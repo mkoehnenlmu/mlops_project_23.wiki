@@ -15,7 +15,7 @@ Explainability (e.g. features causal for prediction or counterfactual explanatio
 [ML Framework]
 We will use Pytorch Lightning to train a model for predicting the delays. We are working with a simple use case which enables us to focus on the development of the ML pipeline. Cross-validated, multi-objective tuning will be performed to find a well performing yet lightweight model.
 
-# Inclusion of LightGBM into the project
+# Inclusion of Pytorch Lightning into the project
 Lightning will be responsible for training and inference tasks in the respective docker containers in the cloud.
 
 # Data
