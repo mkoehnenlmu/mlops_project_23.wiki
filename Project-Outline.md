@@ -39,7 +39,7 @@
 ***
 
 
-- [ ] Model Monitoring: SOME solution 
+## Model Monitoring: SOME solution 
 
 - [ ] When you have something that works somewhat, remember at some point to to some profiling and see if you can optimize your code 
 
@@ -104,8 +104,7 @@
 
 ***
 
-
-    Addtional 
+##   Addtional 
 
 - [ ] Revisit your initial project description. Did the project turn out as you wanted? 
 
