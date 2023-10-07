@@ -1,40 +1,43 @@
 
-- [ ] Create a git repository 
+- [x] Create a git repository 
 
-- [ ] Make sure that all team members have write access to the github repository 
+- [x] Make sure that all team members have write access to the github repository 
 
 - [ ] Create a dedicated environment for you project to keep track of your packages 
-    - add the conda exported file to github 
+    -> add the conda exported file to github @maya
 
-- [ ] Create the initial file structure using cookiecutter 
+- [x] Create the initial file structure using cookiecutter 
 
-- [ ] Fill out the make_dataset.py file such that it downloads whatever data you need and 
+- [x] Fill out the make_dataset.py file such that it downloads whatever data you need and 
 
-- [ ] Add a model file and a training script and get that running 
+- [x] Add a model file and a training script and get that running 
 
-- [ ] Remember to fill out the requirements.txt file with whatever dependencies that you are using 
+- [x] Remember to fill out the requirements.txt file with whatever dependencies that you are using 
 
-    - double check everything is in there 
+    - double check in the end everything is in there @maya, @jan
 
-- [ ] Remember to comply with good coding practices (pep8) while doing the project 
+- [x] Remember to comply with good coding practices (pep8) while doing the project 
 
 - [ ] Do a bit of code typing and remember to document essential parts of your code 
 
-    - typing, docstrings? 
+    - typing, docstrings? @maya
 
-- [ ] Setup version control for your data or part of your data 
+- [x] Setup version control for your data or part of your data 
 
     - was there in dvc, now data versioning in gcs 
 
-- [ ] Construct one or multiple docker files for your code 
+- [x] Construct one or multiple docker files for your code 
 
-- [ ] Build the docker files locally and make sure they work as intended 
+- [x] Build the docker files locally and make sure they work as intended 
 
-- [ ] Write one or multiple configurations files for your experiments 
+- [x] Write one or multiple configurations files for your experiments 
 
-    - potentially more when tuning model 
+    - [ ] potentially more when tuning model 
 
-- [ ] Used Hydra to load the configurations and manage your hyperparameters 
+- [x] Used Hydra to load the configurations and manage your hyperparameters 
+
+***
+
 
 - [ ] Model Monitoring: SOME solution 
 
@@ -46,25 +49,27 @@
 
     - once model is optimized? 
 
-- [ ] Use Pytorch-lightning (if applicable) to reduce the amount of boilerplate in your code 
+***
 
-- [ ] Write unit tests related to the data part of your code 
+- [x] Use Pytorch-lightning (if applicable) to reduce the amount of boilerplate in your code 
 
-- [ ] Write unit tests related to model construction and or model training 
+- [x] Write unit tests related to the data part of your code 
 
-- [ ] Calculate the coverage. = 91% :) 
+- [x] Write unit tests related to model construction and or model training 
 
-- [ ] Get some continuous integration running on the github repository 
+- [x] Calculate the coverage. = 91% :) 
 
-- [ ] Create a data storage in GCP Bucket for you data and preferable link this with your data version control setup 
+- [x] Get some continuous integration running on the github repository 
+
+- [x] Create a data storage in GCP Bucket for you data and preferable link this with your data version control setup 
 
     - link this with your data version control setup: not useful in our case (ML) 
 
-- [ ] Create a trigger workflow for automatically building your docker images 
+- [x] Create a trigger workflow for automatically building your docker images 
 
     - trigger - pr, push on main 
 
-- [ ] Get your model training in GCP using either the Engine or Vertex AI 
+- [x] Get your model training in GCP using either the Engine or Vertex AI 
 
     - should work, currently everything in engine 
 
@@ -96,6 +101,9 @@
 - [ ] If applicable, play around with distributed model training 
 
 - [ ] Play around with quantization, compilation and pruning for you trained models to increase inference speed 
+
+***
+
 
     Addtional 
 
