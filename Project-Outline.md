@@ -1,5 +1,5 @@
 
-- [x] Create a git repository 
+- **[x]** Create a git repository 
 
 - [x] Make sure that all team members have write access to the github repository 
 
