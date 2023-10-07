@@ -1,4 +1,4 @@
-
+## Week 1
 - [x] Create a git repository 
 
 - [x] Make sure that all team members have write access to the github repository 
@@ -53,6 +53,8 @@
 
 - [x] Use Pytorch-lightning (if applicable) to reduce the amount of boilerplate in your code 
 
+## Week 2
+
 - [x] Write unit tests related to the data part of your code 
 
 - [x] Write unit tests related to model construction and or model training 
@@ -83,7 +85,9 @@
 
     - check whether useful, because model needs to loaded every time 
 
-    - have everything in engine? Or use maybe vertex 
+    - have everything in engine? Or use maybe vertex
+
+## Week 3
 
 - [ ] Check how robust your model is towards data drifting 
 
